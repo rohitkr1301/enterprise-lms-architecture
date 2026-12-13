@@ -4,7 +4,7 @@
 
 An independent technical project exploring the design, governance and operation of enterprise Learning Management Systems (LMS), using Canvas LMS as the reference platform.
 
-The project focuses on developing a scalable and sustainable architecture that supports consistent course delivery, operational efficiency, content governance, systems integration and automation across large educational institutions.
+The project focuses on developing a scalable and sustainable architecture that supports consistent course delivery, operational efficiency and content governance across large educational institutions.
 
 ## Business Problem
 
@@ -16,7 +16,7 @@ Educational institutions managing large course portfolios across multiple teachi
 * Preventing incorrect Blueprint associations and synchronisation issues.
 * Ensuring course readiness and quality assurance before publication.
 * Managing content changes without disrupting active teaching periods.
-* Reducing repetitive administrative tasks through automation.
+* Reducing repetitive administrative tasks.
 * Maintaining operational visibility across large course portfolios.
 
 ## Project Objectives
@@ -24,37 +24,60 @@ Educational institutions managing large course portfolios across multiple teachi
 * Design a scalable LMS architecture that supports multiple delivery models.
 * Establish clear governance, content ownership and operational responsibilities.
 * Develop standardised course lifecycle and quality assurance processes.
-* Investigate technical risks, failure scenarios and recovery procedures.
-* Develop API based automation to improve operational efficiency.
-* Establish monitoring, reporting and analytics capabilities.
-* Explore cloud infrastructure for hosting and scaling automation services.
+* Identify technical risks and operational challenges.
+* Identify opportunities for automation and continuous improvement.
 
 ## Project Scope
 
 | Domain | Focus |
 | :--- | :--- |
-| Architecture | Blueprint structure, course hierarchy and platform design |
+| Architecture | Blueprint structure, course hierarchy and architectural decisions |
 | Governance | Content ownership, permissions and change management |
 | Operations | Course lifecycle, quality assurance and release management |
-| Reliability | Risk mitigation, incident management and recovery |
-| Automation | API integration, auditing and administrative workflows |
-| Analytics | Operational reporting and course readiness monitoring |
-| Infrastructure | Cloud services, deployment and monitoring |
+| Reliability | Risk mitigation, exception management and recovery considerations |
+
+## Project Documentation
+
+### Architecture
+
+* [Canvas Blueprint Architecture](architecture/blueprint_structure.md)
+* [Architecture Decision Records](architecture/design-decisions.md)
+
+### Operations
+
+* [Course Lifecycle Management](operations/course-lifecycle.md)
+
+### Governance
+
+* [Course Quality Assurance Framework](governance/quality-assurance.md)
+* [Content Ownership and Governance](governance/content-ownership.md)
 
 ## Technologies and Tools
 
 | Technology | Purpose |
 | :--- | :--- |
 | Canvas LMS | Reference learning management platform |
-| Mermaid | Technical diagrams and process documentation |
-| Draw.io | Architecture and business process modelling |
+| Miro | Architecture and business process modelling |
+| Mermaid | Technical diagrams and architectural visualisation |
 | Markdown | Technical documentation |
-| Git and GitHub | Version control and project management |
-
-Planned technologies include Python, REST APIs, PostgreSQL, Power BI, Microsoft Azure and Terraform.
+| Git and GitHub | Version control and project documentation |
 
 ## Project Status
 
-This project is under active development. The initial phase focuses on architecture design, governance and operational processes, with technical validation, automation and infrastructure implementation planned for subsequent phases.
+The current project focuses on architecture design, operational processes and governance.
 
 This is an independent reference architecture project and does not represent a production deployment at a specific educational institution.
+
+## Future Exploration
+
+Potential areas for further exploration include:
+
+* Canvas API automation and course quality auditing using Python.
+* Blueprint synchronisation behaviour, risk mitigation and recovery procedures.
+* Data extraction, transformation and storage using ETL pipelines and PostgreSQL.
+* Operational analytics and course readiness dashboards using Power BI.
+* Cloud infrastructure for hosting and monitoring automation services.
+* Infrastructure as Code, automated testing and CI/CD pipelines.
+* Systems integration and business process automation.
+
+These areas represent potential extensions to the existing architecture and will evolve as the project develops.
