@@ -51,6 +51,8 @@ Educational institutions managing large course portfolios across multiple teachi
 
 * [Course Quality Assurance Framework](governance/quality-assurance.md)
 * [Content Ownership and Governance](governance/content-ownership.md)
+* [Exception Management and Recover](governance/exception-management.md)
+* [Change Management](governance/change-management.md)
 
 ## Technologies and Tools
 
